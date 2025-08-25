@@ -1,0 +1,343 @@
+/* the header */
+.header{
+    background-image:url(../image/5.jpg);
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+}
+ .phone {
+	float: left;
+    margin: .5em 2em 0 0;
+    padding-top: .10em;
+}
+.phone{
+	color: #FFFFFF;
+    font-size: .9em;
+    margin: 0;
+    font-weight: 800;
+}
+.location{
+	padding-left:.20em;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: .9em;
+    padding-top: .10em;
+}
+
+/* search */
+.example{
+    float: right;
+    width: 10%;
+}
+.example input[type="text"] {
+    display: inline-block;
+    background: none;
+    border: none;
+    border-bottom: solid 1px #ffffff;
+    width: 80%;
+    padding-right: .10em;
+    outline: none;
+    font-size: .9em;
+    color: #FFFFFF;
+    padding-top: 0;
+}
+.example button{
+    color: #ffffff;
+    font-size: .9em;
+    border: none;
+    background: none;
+}
+.logo{
+	text-align: center;
+    float: left;
+}
+.logo{
+    margin: 0;
+}
+.logo {
+    color: #fff;
+    font-size: 1.2em;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+main nav {
+    border: none !important;
+    background: none !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+}
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    float: none;
+    text-align: center;
+    padding-left: 400px;
+    background: none !important;
+  }
+  .nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    background: none !important;
+  }
+  .nav-links li a:hover,
+.nav-links li a.active {
+  color: orange;
+}
+.social-icons{
+    float: right;
+}
+.social-icons ul{
+	padding-right:0px;
+	margin:0;
+}
+.social-icons ul li{
+    display: inline-block;
+}
+.social-icons ul li a {
+	color: #FFFFFF;
+    text-align: center;
+}
+.social-icons ul li a i.fa{
+    transition: 0.5s all;
+    background: #363636;
+    width: 40px;
+    height: 40px;
+    line-height: 2.5em;
+    border-radius: 50%;
+}
+.social-icons ul li a i.fab{
+    transition: 0.5s all;
+    background: #363636;
+    width: 40px;
+    height: 40px;
+    line-height: 2.5em;
+    border-radius: 50%;
+}
+.social-icons ul li a i.fab.fa-facebook:hover {
+	background:#3b5998;
+}
+.social-icons ul li a i.fab.fa-twitter{
+	margin:0 1em;
+}
+.social-icons ul li a i.fab.fa-twitter:hover{
+	background: #55acee;
+}
+.social-icons ul li a i.fa.fa-rss{
+	margin:0 1em 0 0;
+}
+.social-icons ul li a i.fa.fa-rss:hover{
+	background: #f26522;
+}
+.social-icons ul li a i.fab.fa-vk:hover{
+	background: #45668e;
+} */
+/* hero style */
+.hero{
+	padding: 3em 0;
+}
+.zoom{
+    text-align: center;
+}
+.zoom h3{
+	color: #FFFFFF;
+    font-size: 2em;
+    margin: 0;
+    text-transform: uppercase;
+    position: relative;
+    letter-spacing: 7px;
+}
+.zoom h3 span{
+	font-size: 10em;
+    font-weight: 800;
+}
+.zoom p{
+    color: #FFFFFF;
+    font-size: .9em;
+    margin: 1em 0 0 0;
+    line-height: 1.8em;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+.zoom-button {
+    margin: 2em auto 1em;
+}
+.zoom-button  {
+	color: #fec303;
+    font-size: 1em;
+    padding: .5em 2em;
+    /* border: solid 2px #fec303; */
+    text-decoration: none;
+    margin: 0;
+    /*   */
+}
+.zoom-button :hover {
+    color: #FFFFFF;
+    background: none;
+    border: solid 2px #FFFFFF;
+}
+/* welcome styling */
+.welcome{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.welcome-head{
+    text-align: center;
+}
+.welcome-head h2{
+    font-size: 3rem;
+}
+.col-md-3{
+    text-align: center;
+}
+.col-md-3:hover{
+	background:#fec303;
+    border: solid 1px #fec303;
+}
+.col-md-3:hover p{
+	color:#FFFFFF;
+}
+.col-md-3{
+    padding-top: 20px;
+}
+
+/* about styling */
+.content{
+    background-image:url(../image/4.jpg);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    /* background-attachment: fixed; */
+    background-position: center;
+    background-size: cover;
+}
+.abouhead{
+    text-align: center;
+    color: aliceblue;
+    backdrop-filter: blur(50px)
+}
+.abouhead h2{
+    font-size: 3rem;
+    padding-top: 20px;
+}
+.container{
+    display: grid;
+    grid-template-columns: auto auto;
+    color: white;
+    border: 20PX;
+    padding: 50px;
+    backdrop-filter: blur(5px);
+}
+.container h3{
+    font-size: 20px;
+}
+
+/* what we offer styling */
+.what container-fluid{
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.col-md-8 h3{
+    font-size: 5rem;
+}
+
+/* gallery styling*/
+.gallery {
+    color: black;
+    background-color: grey;
+}
+.galleryhead{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.galleryhead h2{
+    font-size: 3rem;
+    text-transform: uppercase;
+}
+
+
+/* testimonial styling */
+.colcontainer{
+    color: black;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.row{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.teshead{
+    text-align: center;
+}
+.teshead h2{
+    font-size: 3rem;
+}
+.col-md-4 h5{
+    color: #fec303;
+}
+.col-md-4 p span{
+    font-size: .10em;
+    color:black ;
+}
+
+/* TEAM STYLING */
+.team{
+    background-image:url(../image/5.jpg) ;
+    background-size: cover;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+}
+.teamhead{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #ccc;
+    
+}
+.flip-container {
+    perspective: 1000px;
+    display: inline-block;
+    margin: 20px;
+    width: 200px;
+    height: 200px;
+  }
+  .flipper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+  }
+  .flip-container:hover .flipper {
+    transform: rotateY(180deg);
+  }
+  .front, .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    background-color: #fec303;
+  }
+  .back {
+    transform: rotateY(180deg);
+    /* background-color: #FFFFFF; */
+  }
+  
+  .back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .front{
+    background: transparent;
+    border: none;
+  }
+
+/* blog styling */
