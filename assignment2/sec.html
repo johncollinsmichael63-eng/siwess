@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election Form</title>
+    <link rel="stylesheet" href="sec.css">
+</head>
+<body>
+    <div>
+      <h1>CANDIDATE REGISTRATION FORM</h1>
+      <H2>FILL IN THE FOLOWING FORM</H2>
+      <form action="">
+        <div class="national-id">
+            <label for="myfile">ADD YOUR PASSPORT:</label>
+            <input type="file" id="myfile" name="myfile">
+        </div>
+        <!-- NAMES -->
+        <div class="form name">
+            <div class="first-name">
+                <label for="fname">
+                    FIRST NAME:
+                </label>
+                <input type="text" id="fname" name="fname"><br>
+            </div>
+            <div class="last-name">
+                <label for="lname">
+                    LAST NAME:
+                </label>
+                <input type="text" id="lname" name="lname"><br>
+            </div>
+        </div>
+
+        <!-- date of birth -->
+        <div class="date">
+            <label for="birthday">DATE OF BIRTH:</label>
+            <input type="date" id="birthday" name="birthday">
+        </div>
+        
+        <!-- gender -->
+         <div class="gender">
+            GENDER: <br>
+            <input type="radio" id="male" name="male">
+            <label for="male">
+                MALE
+            </label><br>
+            <input type="radio" id="female" name="female">
+            <label for="female">
+                FEMALE
+            </label><br>
+            <input type="radio" id="others" name="others">
+            <label for="others">
+                OTHERS
+            </label><br>
+         </div>
+
+         <!-- nationality -->
+          <div class="nationality">
+            <label for="nationality">
+                NATIONALITY:
+            </label>
+            <input type="text" id="nationality" name="nationality">
+          </div>
+          <div class="soo">
+            <label for="soo">
+                STATE OF ORIGIN:
+            </label>
+            <input type="text" id="soo" name="soo">
+          </div>
+          <div class="lga">
+            <label for="lga">
+                LGA:
+            </label>
+            <input type="text" id="lga" name="lga">
+          </div>
+          <div class="national-id">
+            <label for="myfile">Select a file:</label>
+            <input type="file" id="myfile" name="myfile">
+          </div>
+
+          <!-- education -->
+           <div class="education">
+            <label for="edu">
+                 EDUCATION / DEGREE:
+            </label>
+            <input type="text" id="edu" name="edu">
+           </div> 
+
+           <!-- post -->
+           <div class="post">
+            <label for="posts">SELECT YOUR DESIRED POST:</label>
+            <select id="posts" name="posts">
+             <option value="president">President</option>
+             <option value="vice president">Vice President</option>
+             <option value="secetary">Secetary</option>
+             <option value="pro">PRO</option>
+            </select>
+           </div>
+           <!-- informations -->
+            <div class="phone">
+                <label for="pho">
+                    PHONE NUMBER:
+                </label>
+                <input type="tel" id="pho" name="pho">
+            </div>
+            <div class="address">
+                <label for="add">
+                    ADDRESS:
+                </label>
+                <input type="text" id="add" name="add">
+            </div>
+            <div class="email">
+                <label for="email">
+                    EMAIL:
+                </label>
+                <input type="email" id="email" class="email">
+            </div>
+            <div class="submit">
+                <input type="submit">
+            </div>
+      </form>
+    </div>
+</body>
+</html>    

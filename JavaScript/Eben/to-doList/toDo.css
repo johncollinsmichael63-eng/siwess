@@ -1,0 +1,38 @@
+body {
+  background: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: #fff;
+  max-width: 500px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: bold;
+}
+
+.task-list-item {
+  transition: all 0.3s ease;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #777;
+}
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+  #taskInput {
+    font-size: 0.9rem;
+  }
+  #addBtn {
+    font-size: 0.9rem;
+  }
+}

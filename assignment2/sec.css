@@ -1,0 +1,63 @@
+/* names styling */
+.last-name{
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.first-name{
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-bottom: 0;
+}
+
+/* date styling */
+.date{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+/* gender styling */
+.gender{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+/* nationality styling */
+.nationality{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.soo{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.lga{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.national-id{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+/* education styling */
+.education{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.post{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.phone{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.address{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+.email{
+    padding-left: 20px;
+    padding-bottom: 20px;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter App</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+    body {
+      background-color: rgba(12, 2, 56, 0.4);
+    }
+
+    .bttn:hover {
+      background-color: aqua;
+    }
+
+    #count {
+      margin: 1rem 0;
+      transition: color 0.3s ease;
+    }
+
+    @media (max-width: 576px){
+      #count {
+        font-size: 2.5rem;
+      }
+      .btn {
+        flex: 1 1 100px;
+      }
+    }
+  </style>
+</head>
+
+<body class="d-flex justify-content-center align-items-center vh-100">
+  <div class="container text-center p-4 bg-white rounded-4">
+
+    <h1 class="mb-4 fw-bold text-primary">Counter</h1>
+
+    <div id="count" class="display-3">0</div>
+
+    <div class="d-flex flex wrap justify-content-center gap-3 mt-4">
+      <button class="bttn btn btn-danger decrease">-</button>
+      <button class="btn btn-secondary reset">Reset</button>
+      <button class="bttn btn btn-success increase">+</button>
+    </div>
+    
+  </div>
+
+  <script src="counter.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

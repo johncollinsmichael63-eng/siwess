@@ -1,0 +1,28 @@
+body {
+  display: flex;
+  background-color: aqua;
+}
+
+form {
+  text-align: left !important;
+}
+
+.line-input {
+  border: none;
+  border-bottom: 1px solid #000000;
+  outline: none;
+  font-size: 16px;
+  padding: 2px 4px;
+  width: 200px;
+  background-color: aqua;
+}
+
+button {
+  margin-top: 20px;
+  background-color: blue;
+  color: white;
+}
+
+button:hover {
+  background-color: black;
+}
